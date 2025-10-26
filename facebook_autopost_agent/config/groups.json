@@ -1,0 +1,8 @@
+{
+  "groups": [],
+  "settings": {
+    "delayBetweenPosts": 30000,
+    "maxRetryAttempts": 3,
+    "enableLogging": true
+  }
+}

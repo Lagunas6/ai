@@ -1,0 +1,28 @@
+{
+  "name": "facebook-autopost-agent",
+  "version": "1.0.0",
+  "description": "Automated Facebook group posting agent",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "facebook",
+    "automation",
+    "posting",
+    "groups",
+    "social-media"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "commander": "^11.1.0",
+    "dotenv": "^16.3.1",
+    "chalk": "^4.1.2",
+    "fs-extra": "^11.1.1",
+    "inquirer": "^8.2.6",
+    "node-cron": "^3.0.3"
+  }
+}

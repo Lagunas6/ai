@@ -1,0 +1,42 @@
+[
+  {
+    "id": "welcome_post",
+    "name": "Welcome Post",
+    "message": "🎉 Welcome to our community! We're excited to have you here. Feel free to introduce yourself and let us know what brings you to our group. Posted on {{date}} at {{time}}.",
+    "link": null,
+    "imageUrl": null,
+    "enabled": true
+  },
+  {
+    "id": "daily_motivation",
+    "name": "Daily Motivation",
+    "message": "💪 Good morning everyone! Here's your daily motivation: \"Success is not final, failure is not fatal: it is the courage to continue that counts.\" - Winston Churchill\n\nWhat's your goal for today? Share it in the comments! 🚀\n\n#Motivation #DailyInspiration #{{date}}",
+    "link": null,
+    "imageUrl": null,
+    "enabled": true
+  },
+  {
+    "id": "product_promotion",
+    "name": "Product Promotion",
+    "message": "🔥 SPECIAL OFFER ALERT! 🔥\n\nCheck out our latest {{product}} - now available with exclusive discount!\n\n✅ High Quality\n✅ Fast Delivery\n✅ Money Back Guarantee\n\nDon't miss out! Offer valid until {{end_date}}.\n\n#Sale #SpecialOffer #{{product}}",
+    "link": "https://your-website.com/product",
+    "imageUrl": null,
+    "enabled": false
+  },
+  {
+    "id": "weekly_tips",
+    "name": "Weekly Tips",
+    "message": "📚 WEEKLY TIP TUESDAY! 📚\n\nToday's tip: {{tip}}\n\nThis simple strategy can help you {{benefit}}. Try it out and let us know how it works for you!\n\nWhat tips would you like to see next week? Comment below! 👇\n\n#Tips #Tuesday #WeeklyAdvice",
+    "link": null,
+    "imageUrl": null,
+    "enabled": true
+  },
+  {
+    "id": "community_engagement",
+    "name": "Community Engagement",
+    "message": "🤝 COMMUNITY SPOTLIGHT! 🤝\n\nThis week we want to highlight the amazing contributions from our community members!\n\n🌟 Share something you've learned recently\n🌟 Help answer questions from new members  \n🌟 Share your success stories\n\nLet's support each other and grow together! 💪\n\n#Community #Support #Growth #{{date}}",
+    "link": null,
+    "imageUrl": null,
+    "enabled": true
+  }
+]
